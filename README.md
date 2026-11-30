@@ -5,6 +5,9 @@ Shoppers rarely give a complete request ("something for running in rain, not too
 ClarifyCart predicts what's missing, asks **at most one** question (only when it changes the results),
 and shows its assumptions so the user can correct them.
 
+## 🚀 Live Demo
+https://clarifycart.streamlit.app/
+
 ## Pipeline
 `parser` (explicit constraints) → `predictor` (inferred preferences + confidence) → `policy` (ask or act) →
 `retriever` (BM25 + n-gram TF-IDF hybrid, hard filters) → `ranker` (confidence-weighted preferences) → `explainer`.
