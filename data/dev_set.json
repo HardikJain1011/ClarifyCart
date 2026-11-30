@@ -1,0 +1,513 @@
+[
+ {
+  "id": "Q001",
+  "type": "full",
+  "query": "waterproof sneakers below 3000",
+  "reply": null,
+  "expected": {
+   "category": "shoes",
+   "max_price": 3000,
+   "required_tags": [
+    "waterproof"
+   ]
+  }
+ },
+ {
+  "id": "Q002",
+  "type": "full",
+  "query": "lightweight shoes below 4000",
+  "reply": null,
+  "expected": {
+   "category": "shoes",
+   "max_price": 4000,
+   "required_tags": [
+    "lightweight"
+   ]
+  }
+ },
+ {
+  "id": "Q003",
+  "type": "vague",
+  "query": "sneakers for rainy weather, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "shoes",
+   "max_price": 3990,
+   "required_tags": [
+    "waterproof"
+   ]
+  }
+ },
+ {
+  "id": "Q004",
+  "type": "vague",
+  "query": "sneakers for running, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "shoes",
+   "max_price": 3990,
+   "required_tags": [
+    "lightweight"
+   ]
+  }
+ },
+ {
+  "id": "Q005",
+  "type": "needs_budget",
+  "query": "waterproof shoes",
+  "reply": "under 3k",
+  "expected": {
+   "category": "shoes",
+   "max_price": 3000,
+   "required_tags": [
+    "waterproof"
+   ]
+  }
+ },
+ {
+  "id": "Q006",
+  "type": "brand",
+  "query": "Nike shoes under ₹15000",
+  "reply": null,
+  "expected": {
+   "category": "shoes",
+   "max_price": 15000,
+   "brand": "Nike"
+  }
+ },
+ {
+  "id": "Q007",
+  "type": "needs_category",
+  "query": "I need a gift for my friend",
+  "reply": "shoes under ₹2500",
+  "expected": {
+   "category": "shoes",
+   "max_price": 2500,
+   "required_tags": []
+  }
+ },
+ {
+  "id": "Q008",
+  "type": "full",
+  "query": "waterproof jacket under ₹4500",
+  "reply": null,
+  "expected": {
+   "category": "jacket",
+   "max_price": 4500,
+   "required_tags": [
+    "waterproof"
+   ]
+  }
+ },
+ {
+  "id": "Q009",
+  "type": "full",
+  "query": "insulated jacket under ₹2500",
+  "reply": null,
+  "expected": {
+   "category": "jacket",
+   "max_price": 2500,
+   "required_tags": [
+    "insulated"
+   ]
+  }
+ },
+ {
+  "id": "Q010",
+  "type": "vague",
+  "query": "jacket for monsoon, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "jacket",
+   "max_price": 5080,
+   "required_tags": [
+    "waterproof"
+   ]
+  }
+ },
+ {
+  "id": "Q011",
+  "type": "vague",
+  "query": "jacket for winter, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "jacket",
+   "max_price": 5080,
+   "required_tags": [
+    "insulated"
+   ]
+  }
+ },
+ {
+  "id": "Q012",
+  "type": "needs_budget",
+  "query": "waterproof jacket",
+  "reply": "under 3k",
+  "expected": {
+   "category": "jacket",
+   "max_price": 3000,
+   "required_tags": [
+    "waterproof"
+   ]
+  }
+ },
+ {
+  "id": "Q013",
+  "type": "brand",
+  "query": "Wildcraft jacket below 6500",
+  "reply": null,
+  "expected": {
+   "category": "jacket",
+   "max_price": 6500,
+   "brand": "Wildcraft"
+  }
+ },
+ {
+  "id": "Q014",
+  "type": "needs_category",
+  "query": "I need a gift for my brother",
+  "reply": "jacket under ₹2500",
+  "expected": {
+   "category": "jacket",
+   "max_price": 2500,
+   "required_tags": []
+  }
+ },
+ {
+  "id": "Q015",
+  "type": "full",
+  "query": "noise cancelling earphones below 9000",
+  "reply": null,
+  "expected": {
+   "category": "headphones",
+   "max_price": 9000,
+   "required_tags": [
+    "noise-cancelling"
+   ]
+  }
+ },
+ {
+  "id": "Q016",
+  "type": "full",
+  "query": "sweatproof headphones under 6k",
+  "reply": null,
+  "expected": {
+   "category": "headphones",
+   "max_price": 6000,
+   "required_tags": [
+    "sweatproof"
+   ]
+  }
+ },
+ {
+  "id": "Q017",
+  "type": "vague",
+  "query": "headphones for long flights, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "headphones",
+   "max_price": 8830,
+   "required_tags": [
+    "noise-cancelling"
+   ]
+  }
+ },
+ {
+  "id": "Q018",
+  "type": "vague",
+  "query": "headphones for gym workouts, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "headphones",
+   "max_price": 8830,
+   "required_tags": [
+    "sweatproof"
+   ]
+  }
+ },
+ {
+  "id": "Q019",
+  "type": "needs_budget",
+  "query": "noise cancelling earphones",
+  "reply": "under 9k",
+  "expected": {
+   "category": "headphones",
+   "max_price": 9000,
+   "required_tags": [
+    "noise-cancelling"
+   ]
+  }
+ },
+ {
+  "id": "Q020",
+  "type": "brand",
+  "query": "Bose headphones under 9k",
+  "reply": null,
+  "expected": {
+   "category": "headphones",
+   "max_price": 9000,
+   "brand": "Bose"
+  }
+ },
+ {
+  "id": "Q021",
+  "type": "needs_category",
+  "query": "I need a gift for my friend",
+  "reply": "headphones under ₹3000",
+  "expected": {
+   "category": "headphones",
+   "max_price": 3000,
+   "required_tags": []
+  }
+ },
+ {
+  "id": "Q022",
+  "type": "full",
+  "query": "gaming laptop under ₹130000",
+  "reply": null,
+  "expected": {
+   "category": "laptop",
+   "max_price": 130000,
+   "required_tags": [
+    "gaming"
+   ]
+  }
+ },
+ {
+  "id": "Q023",
+  "type": "full",
+  "query": "high ram laptop under 47k",
+  "reply": null,
+  "expected": {
+   "category": "laptop",
+   "max_price": 47000,
+   "required_tags": [
+    "high-ram"
+   ]
+  }
+ },
+ {
+  "id": "Q024",
+  "type": "vague",
+  "query": "laptop for gaming, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "laptop",
+   "max_price": 116210,
+   "required_tags": [
+    "gaming"
+   ]
+  }
+ },
+ {
+  "id": "Q025",
+  "type": "vague",
+  "query": "laptop for coding, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "laptop",
+   "max_price": 116210,
+   "required_tags": [
+    "high-ram"
+   ]
+  }
+ },
+ {
+  "id": "Q026",
+  "type": "needs_budget",
+  "query": "gaming laptop",
+  "reply": "below 78000",
+  "expected": {
+   "category": "laptop",
+   "max_price": 78000,
+   "required_tags": [
+    "gaming"
+   ]
+  }
+ },
+ {
+  "id": "Q027",
+  "type": "needs_category",
+  "query": "I need a gift for my friend",
+  "reply": "laptop under 35k",
+  "expected": {
+   "category": "laptop",
+   "max_price": 35000,
+   "required_tags": []
+  }
+ },
+ {
+  "id": "Q028",
+  "type": "full",
+  "query": "waterproof backpack under ₹4500",
+  "reply": null,
+  "expected": {
+   "category": "backpack",
+   "max_price": 4500,
+   "required_tags": [
+    "waterproof"
+   ]
+  }
+ },
+ {
+  "id": "Q029",
+  "type": "full",
+  "query": "laptop compartment backpack under ₹2500",
+  "reply": null,
+  "expected": {
+   "category": "backpack",
+   "max_price": 2500,
+   "required_tags": [
+    "laptop-compartment"
+   ]
+  }
+ },
+ {
+  "id": "Q030",
+  "type": "vague",
+  "query": "backpack for trekking, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "backpack",
+   "max_price": 2110,
+   "required_tags": [
+    "waterproof"
+   ]
+  }
+ },
+ {
+  "id": "Q031",
+  "type": "vague",
+  "query": "backpack for college, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "backpack",
+   "max_price": 2110,
+   "required_tags": [
+    "laptop-compartment"
+   ]
+  }
+ },
+ {
+  "id": "Q032",
+  "type": "needs_budget",
+  "query": "waterproof backpack",
+  "reply": "under ₹2500",
+  "expected": {
+   "category": "backpack",
+   "max_price": 2500,
+   "required_tags": [
+    "waterproof"
+   ]
+  }
+ },
+ {
+  "id": "Q033",
+  "type": "brand",
+  "query": "Wildcraft backpack under ₹1500",
+  "reply": null,
+  "expected": {
+   "category": "backpack",
+   "max_price": 1500,
+   "brand": "Wildcraft"
+  }
+ },
+ {
+  "id": "Q034",
+  "type": "needs_category",
+  "query": "I need a gift for my friend",
+  "reply": "backpack under ₹1000",
+  "expected": {
+   "category": "backpack",
+   "max_price": 1000,
+   "required_tags": []
+  }
+ },
+ {
+  "id": "Q035",
+  "type": "full",
+  "query": "fitness smartwatch below 7500",
+  "reply": null,
+  "expected": {
+   "category": "smartwatch",
+   "max_price": 7500,
+   "required_tags": [
+    "fitness"
+   ]
+  }
+ },
+ {
+  "id": "Q036",
+  "type": "full",
+  "query": "long battery smartwatch under ₹5500",
+  "reply": null,
+  "expected": {
+   "category": "smartwatch",
+   "max_price": 5500,
+   "required_tags": [
+    "long-battery"
+   ]
+  }
+ },
+ {
+  "id": "Q037",
+  "type": "vague",
+  "query": "smartwatch for gym, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "smartwatch",
+   "max_price": 7500,
+   "required_tags": [
+    "fitness"
+   ]
+  }
+ },
+ {
+  "id": "Q038",
+  "type": "vague",
+  "query": "smartwatch for office, not too expensive",
+  "reply": null,
+  "expected": {
+   "category": "smartwatch",
+   "max_price": 7500,
+   "required_tags": [
+    "long-battery"
+   ]
+  }
+ },
+ {
+  "id": "Q039",
+  "type": "needs_budget",
+  "query": "fitness smartwatch",
+  "reply": "below 4000",
+  "expected": {
+   "category": "smartwatch",
+   "max_price": 4000,
+   "required_tags": [
+    "fitness"
+   ]
+  }
+ },
+ {
+  "id": "Q040",
+  "type": "brand",
+  "query": "Garmin smartwatch under 12k",
+  "reply": null,
+  "expected": {
+   "category": "smartwatch",
+   "max_price": 12000,
+   "brand": "Garmin"
+  }
+ },
+ {
+  "id": "Q041",
+  "type": "needs_category",
+  "query": "I need a gift for my friend",
+  "reply": "smartwatch under ₹3500",
+  "expected": {
+   "category": "smartwatch",
+   "max_price": 3500,
+   "required_tags": []
+  }
+ }
+]

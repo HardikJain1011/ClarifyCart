@@ -1,0 +1,124 @@
+system,id,type,query,asked_question,top5,top1_name
+baseline_bm25,Q001,full,waterproof sneakers below 3000,False,SHO-002 SHO-010 SHO-006 JAC-014 SMA-006,Skechers Casual Sneakers 25
+baseline_bm25,Q002,full,lightweight shoes below 4000,False,SHO-013 SHO-012 SHO-011 SHO-000 SHO-002,Puma Running Shoes 73
+baseline_bm25,Q003,vague,"sneakers for rainy weather, not too expensive",False,SHO-010 SHO-006 SHO-002 SMA-015 SMA-014,Nike Casual Sneakers 50
+baseline_bm25,Q004,vague,"sneakers for running, not too expensive",False,SHO-010 SHO-006 SHO-002 SHO-007 SHO-001,Nike Casual Sneakers 50
+baseline_bm25,Q005,needs_budget,waterproof shoes,False,SHO-007 SHO-004 SHO-001 SHO-014 SHO-009,Asics Running Shoes 33
+baseline_bm25,Q006,brand,Nike shoes under ₹15000,False,SHO-003 SHO-010 SHO-007 SHO-004 SHO-001,Nike Running Shoes 81
+baseline_bm25,Q007,needs_category,I need a gift for my friend,False,SMA-015 SMA-014 SMA-013 SMA-012 SMA-011,Samsung Smartwatch 21
+baseline_bm25,Q008,full,waterproof jacket under ₹4500,False,JAC-001 JAC-015 JAC-007 JAC-014 JAC-010,Wildcraft Puffer Jacket 78
+baseline_bm25,Q009,full,insulated jacket under ₹2500,False,JAC-011 JAC-009 JAC-005 JAC-001 JAC-015,Decathlon Puffer Jacket 55
+baseline_bm25,Q010,vague,"jacket for monsoon, not too expensive",False,JAC-013 JAC-011 JAC-009 JAC-005 JAC-006,Columbia Rain Jacket 70
+baseline_bm25,Q011,vague,"jacket for winter, not too expensive",False,JAC-013 JAC-011 JAC-009 JAC-005 JAC-006,Columbia Rain Jacket 70
+baseline_bm25,Q012,needs_budget,waterproof jacket,False,JAC-001 JAC-015 JAC-007 JAC-014 JAC-010,Wildcraft Puffer Jacket 78
+baseline_bm25,Q013,brand,Wildcraft jacket below 6500,False,JAC-005 JAC-006 JAC-001 BAC-010 BAC-004,Wildcraft Rain Jacket 36
+baseline_bm25,Q014,needs_category,I need a gift for my brother,False,SMA-015 SMA-014 SMA-013 SMA-012 SMA-011,Samsung Smartwatch 21
+baseline_bm25,Q015,full,noise cancelling earphones below 9000,False,HEA-006 HEA-000 HEA-014 HEA-003 HEA-002,Sennheiser Earbuds 33
+baseline_bm25,Q016,full,sweatproof headphones under 6k,False,HEA-011 HEA-002 HEA-001 HEA-007 HEA-013,JBL Wireless Headphones 67
+baseline_bm25,Q017,vague,"headphones for long flights, not too expensive",False,HEA-014 HEA-003 HEA-009 HEA-010 HEA-007,boAt Wireless Headphones 22
+baseline_bm25,Q018,vague,"headphones for gym workouts, not too expensive",False,HEA-013 HEA-011 HEA-008 HEA-014 HEA-003,Sony Wireless Headphones 92
+baseline_bm25,Q019,needs_budget,noise cancelling earphones,False,HEA-006 HEA-000 HEA-014 HEA-003 HEA-002,Sennheiser Earbuds 33
+baseline_bm25,Q020,brand,Bose headphones under 9k,False,HEA-012 HEA-000 HEA-005 HEA-013 HEA-011,Bose Over-Ear Headset 40
+baseline_bm25,Q021,needs_category,I need a gift for my friend,False,SMA-015 SMA-014 SMA-013 SMA-012 SMA-011,Samsung Smartwatch 21
+baseline_bm25,Q022,full,gaming laptop under ₹130000,False,LAP-000 LAP-013 LAP-015 LAP-001 LAP-003,Lenovo Gaming Laptop 12
+baseline_bm25,Q023,full,high ram laptop under 47k,False,LAP-006 LAP-003 LAP-000 LAP-012 LAP-013,Lenovo Ultrabook 18
+baseline_bm25,Q024,vague,"laptop for gaming, not too expensive",False,LAP-000 LAP-013 LAP-015 LAP-001 LAP-003,Lenovo Gaming Laptop 12
+baseline_bm25,Q025,vague,"laptop for coding, not too expensive",False,LAP-013 LAP-003 LAP-000 LAP-012 LAP-015,Asus Gaming Laptop 98
+baseline_bm25,Q026,needs_budget,gaming laptop,False,LAP-000 LAP-013 LAP-015 LAP-001 LAP-003,Lenovo Gaming Laptop 12
+baseline_bm25,Q027,needs_category,I need a gift for my friend,False,SMA-015 SMA-014 SMA-013 SMA-012 SMA-011,Samsung Smartwatch 21
+baseline_bm25,Q028,full,waterproof backpack under ₹4500,False,BAC-009 BAC-004 BAC-002 BAC-013 BAC-011,Wildcraft Travel Backpack 23
+baseline_bm25,Q029,full,laptop compartment backpack under ₹2500,False,BAC-012 BAC-013 BAC-011 BAC-008 BAC-014,Wildcraft Backpack 36
+baseline_bm25,Q030,vague,"backpack for trekking, not too expensive",False,BAC-004 BAC-002 BAC-009 BAC-001 BAC-012,Wildcraft Backpack 28
+baseline_bm25,Q031,vague,"backpack for college, not too expensive",False,BAC-004 BAC-002 BAC-009 BAC-001 BAC-012,Wildcraft Backpack 28
+baseline_bm25,Q032,needs_budget,waterproof backpack,False,BAC-009 BAC-004 BAC-002 BAC-013 BAC-011,Wildcraft Travel Backpack 23
+baseline_bm25,Q033,brand,Wildcraft backpack under ₹1500,False,BAC-004 BAC-009 BAC-010 BAC-012 BAC-015,Wildcraft Backpack 28
+baseline_bm25,Q034,needs_category,I need a gift for my friend,False,SMA-015 SMA-014 SMA-013 SMA-012 SMA-011,Samsung Smartwatch 21
+baseline_bm25,Q035,full,fitness smartwatch below 7500,False,SMA-004 SMA-014 SMA-009 SMA-011 SMA-001,Noise Fitness Watch 60
+baseline_bm25,Q036,full,long battery smartwatch under ₹5500,False,SMA-015 SMA-007 SMA-003 SMA-010 SMA-008,Samsung Smartwatch 21
+baseline_bm25,Q037,vague,"smartwatch for gym, not too expensive",False,SMA-002 SMA-015 SMA-007 SMA-003 SMA-013,Samsung Smartwatch 19
+baseline_bm25,Q038,vague,"smartwatch for office, not too expensive",False,SMA-002 SMA-015 SMA-007 SMA-003 SMA-013,Samsung Smartwatch 19
+baseline_bm25,Q039,needs_budget,fitness smartwatch,False,SMA-004 SMA-014 SMA-009 SMA-011 SMA-001,Noise Fitness Watch 60
+baseline_bm25,Q040,brand,Garmin smartwatch under 12k,False,SMA-010 SMA-000 SMA-002 SMA-015 SMA-007,Garmin Sport Watch 20
+baseline_bm25,Q041,needs_category,I need a gift for my friend,False,SMA-015 SMA-014 SMA-013 SMA-012 SMA-011,Samsung Smartwatch 21
+clarifycart_no_clarify,Q001,full,waterproof sneakers below 3000,False,SHO-004 SHO-001 SHO-008 SHO-011,Skechers Trail Shoes 81
+clarifycart_no_clarify,Q002,full,lightweight shoes below 4000,False,SHO-013 SHO-011 SHO-002,Puma Running Shoes 73
+clarifycart_no_clarify,Q003,vague,"sneakers for rainy weather, not too expensive",False,SHO-002 SHO-009 SHO-008 SHO-004 SHO-001,Skechers Casual Sneakers 25
+clarifycart_no_clarify,Q004,vague,"sneakers for running, not too expensive",False,SHO-002 SHO-013 SHO-011 SHO-001 SHO-007,Skechers Casual Sneakers 25
+clarifycart_no_clarify,Q005,needs_budget,waterproof shoes,False,SHO-004 SHO-007 SHO-001 SHO-009 SHO-008,Skechers Trail Shoes 81
+clarifycart_no_clarify,Q006,brand,Nike shoes under ₹15000,False,SHO-003 SHO-010 SHO-012 SHO-015 SHO-009,Nike Running Shoes 81
+clarifycart_no_clarify,Q007,needs_category,I need a gift for my friend,False,,
+clarifycart_no_clarify,Q008,full,waterproof jacket under ₹4500,False,JAC-001 JAC-007 JAC-014 JAC-008 JAC-004,Wildcraft Puffer Jacket 78
+clarifycart_no_clarify,Q009,full,insulated jacket under ₹2500,False,JAC-011 JAC-001 JAC-012 JAC-008 JAC-004,Decathlon Puffer Jacket 55
+clarifycart_no_clarify,Q010,vague,"jacket for monsoon, not too expensive",False,JAC-007 JAC-001 JAC-010 JAC-014 JAC-004,North Face Rain Jacket 23
+clarifycart_no_clarify,Q011,vague,"jacket for winter, not too expensive",False,JAC-011 JAC-001 JAC-007 JAC-012 JAC-008,Decathlon Puffer Jacket 55
+clarifycart_no_clarify,Q012,needs_budget,waterproof jacket,False,JAC-001 JAC-015 JAC-007 JAC-014 JAC-010,Wildcraft Puffer Jacket 78
+clarifycart_no_clarify,Q013,brand,Wildcraft jacket below 6500,False,JAC-005 JAC-006 JAC-001 JAC-011 JAC-007,Wildcraft Rain Jacket 36
+clarifycart_no_clarify,Q014,needs_category,I need a gift for my brother,False,,
+clarifycart_no_clarify,Q015,full,noise cancelling earphones below 9000,False,HEA-000 HEA-006 HEA-005 HEA-002 HEA-009,Bose Over-Ear Headset 20
+clarifycart_no_clarify,Q016,full,sweatproof headphones under 6k,False,HEA-002 HEA-007 HEA-001,Sennheiser Wireless Headphones 11
+clarifycart_no_clarify,Q017,vague,"headphones for long flights, not too expensive",False,HEA-009 HEA-002 HEA-005 HEA-000 HEA-006,Sennheiser Wireless Headphones 18
+clarifycart_no_clarify,Q018,vague,"headphones for gym workouts, not too expensive",False,HEA-002 HEA-007 HEA-001 HEA-009 HEA-000,Sennheiser Wireless Headphones 11
+clarifycart_no_clarify,Q019,needs_budget,noise cancelling earphones,False,HEA-000 HEA-014 HEA-003 HEA-006 HEA-002,Bose Over-Ear Headset 20
+clarifycart_no_clarify,Q020,brand,Bose headphones under 9k,False,HEA-005 HEA-000 HEA-012 HEA-002 HEA-009,Bose Over-Ear Headset 63
+clarifycart_no_clarify,Q021,needs_category,I need a gift for my friend,False,,
+clarifycart_no_clarify,Q022,full,gaming laptop under ₹130000,False,LAP-000 LAP-008 LAP-001 LAP-015 LAP-005,Lenovo Gaming Laptop 12
+clarifycart_no_clarify,Q023,full,high ram laptop under 47k,False,LAP-006 LAP-012 LAP-000,Lenovo Ultrabook 18
+clarifycart_no_clarify,Q024,vague,"laptop for gaming, not too expensive",False,LAP-000 LAP-015 LAP-001 LAP-008,Lenovo Gaming Laptop 12
+clarifycart_no_clarify,Q025,vague,"laptop for coding, not too expensive",False,LAP-003 LAP-000 LAP-012 LAP-006 LAP-001,Lenovo Gaming Laptop 96
+clarifycart_no_clarify,Q026,needs_budget,gaming laptop,False,LAP-000 LAP-015 LAP-008 LAP-001 LAP-014,Lenovo Gaming Laptop 12
+clarifycart_no_clarify,Q027,needs_category,I need a gift for my friend,False,,
+clarifycart_no_clarify,Q028,full,waterproof backpack under ₹4500,False,BAC-009 BAC-013 BAC-011 BAC-007 BAC-014,Wildcraft Travel Backpack 23
+clarifycart_no_clarify,Q029,full,laptop compartment backpack under ₹2500,False,BAC-013 BAC-005 BAC-014,Wildcraft Daypack 46
+clarifycart_no_clarify,Q030,vague,"backpack for trekking, not too expensive",False,BAC-009 BAC-013 BAC-014 BAC-004 BAC-002,Wildcraft Travel Backpack 23
+clarifycart_no_clarify,Q031,vague,"backpack for college, not too expensive",False,BAC-013 BAC-005 BAC-014 BAC-004 BAC-009,Wildcraft Daypack 46
+clarifycart_no_clarify,Q032,needs_budget,waterproof backpack,False,BAC-009 BAC-013 BAC-011 BAC-008 BAC-014,Wildcraft Travel Backpack 23
+clarifycart_no_clarify,Q033,brand,Wildcraft backpack under ₹1500,False,BAC-004 BAC-009 BAC-005 BAC-002 BAC-003,Wildcraft Backpack 28
+clarifycart_no_clarify,Q034,needs_category,I need a gift for my friend,False,,
+clarifycart_no_clarify,Q035,full,fitness smartwatch below 7500,False,SMA-009 SMA-004 SMA-014 SMA-001 SMA-012,Noise Fitness Watch 34
+clarifycart_no_clarify,Q036,full,long battery smartwatch under ₹5500,False,SMA-007 SMA-000 SMA-012 SMA-001,Noise Smartwatch 60
+clarifycart_no_clarify,Q037,vague,"smartwatch for gym, not too expensive",False,SMA-009 SMA-004 SMA-014 SMA-012 SMA-001,Noise Fitness Watch 34
+clarifycart_no_clarify,Q038,vague,"smartwatch for office, not too expensive",False,SMA-007 SMA-000 SMA-005 SMA-012 SMA-001,Noise Smartwatch 60
+clarifycart_no_clarify,Q039,needs_budget,fitness smartwatch,False,SMA-009 SMA-004 SMA-014 SMA-001 SMA-011,Noise Fitness Watch 34
+clarifycart_no_clarify,Q040,brand,Garmin smartwatch under 12k,False,SMA-010 SMA-000 SMA-015 SMA-007 SMA-009,Garmin Sport Watch 20
+clarifycart_no_clarify,Q041,needs_category,I need a gift for my friend,False,,
+clarifycart_full,Q001,full,waterproof sneakers below 3000,False,SHO-004 SHO-001 SHO-008 SHO-011,Skechers Trail Shoes 81
+clarifycart_full,Q002,full,lightweight shoes below 4000,False,SHO-013 SHO-011 SHO-002,Puma Running Shoes 73
+clarifycart_full,Q003,vague,"sneakers for rainy weather, not too expensive",False,SHO-002 SHO-009 SHO-008 SHO-004 SHO-001,Skechers Casual Sneakers 25
+clarifycart_full,Q004,vague,"sneakers for running, not too expensive",False,SHO-002 SHO-013 SHO-011 SHO-001 SHO-007,Skechers Casual Sneakers 25
+clarifycart_full,Q005,needs_budget,waterproof shoes,True,SHO-004 SHO-001 SHO-008 SHO-011,Skechers Trail Shoes 81
+clarifycart_full,Q006,brand,Nike shoes under ₹15000,False,SHO-003 SHO-010 SHO-012 SHO-015 SHO-009,Nike Running Shoes 81
+clarifycart_full,Q007,needs_category,I need a gift for my friend,True,SHO-004 SHO-001 SHO-013 SHO-011 SHO-006,Skechers Trail Shoes 81
+clarifycart_full,Q008,full,waterproof jacket under ₹4500,False,JAC-001 JAC-007 JAC-014 JAC-008 JAC-004,Wildcraft Puffer Jacket 78
+clarifycart_full,Q009,full,insulated jacket under ₹2500,False,JAC-011 JAC-001 JAC-012 JAC-008 JAC-004,Decathlon Puffer Jacket 55
+clarifycart_full,Q010,vague,"jacket for monsoon, not too expensive",False,JAC-007 JAC-001 JAC-010 JAC-014 JAC-004,North Face Rain Jacket 23
+clarifycart_full,Q011,vague,"jacket for winter, not too expensive",False,JAC-011 JAC-001 JAC-007 JAC-012 JAC-008,Decathlon Puffer Jacket 55
+clarifycart_full,Q012,needs_budget,waterproof jacket,True,JAC-001 JAC-007 JAC-008 JAC-004,Wildcraft Puffer Jacket 78
+clarifycart_full,Q013,brand,Wildcraft jacket below 6500,False,JAC-005 JAC-006 JAC-001 JAC-011 JAC-007,Wildcraft Rain Jacket 36
+clarifycart_full,Q014,needs_category,I need a gift for my brother,True,JAC-011 JAC-001 JAC-013 JAC-000 JAC-012,Decathlon Puffer Jacket 55
+clarifycart_full,Q015,full,noise cancelling earphones below 9000,False,HEA-000 HEA-006 HEA-005 HEA-002 HEA-009,Bose Over-Ear Headset 20
+clarifycart_full,Q016,full,sweatproof headphones under 6k,False,HEA-002 HEA-007 HEA-001,Sennheiser Wireless Headphones 11
+clarifycart_full,Q017,vague,"headphones for long flights, not too expensive",False,HEA-009 HEA-002 HEA-005 HEA-000 HEA-006,Sennheiser Wireless Headphones 18
+clarifycart_full,Q018,vague,"headphones for gym workouts, not too expensive",False,HEA-002 HEA-007 HEA-001 HEA-009 HEA-000,Sennheiser Wireless Headphones 11
+clarifycart_full,Q019,needs_budget,noise cancelling earphones,True,HEA-000 HEA-006 HEA-005 HEA-002 HEA-009,Bose Over-Ear Headset 20
+clarifycart_full,Q020,brand,Bose headphones under 9k,False,HEA-005 HEA-000 HEA-012 HEA-002 HEA-009,Bose Over-Ear Headset 63
+clarifycart_full,Q021,needs_category,I need a gift for my friend,True,HEA-006 HEA-012 HEA-004 HEA-001,Sennheiser Earbuds 33
+clarifycart_full,Q022,full,gaming laptop under ₹130000,False,LAP-000 LAP-008 LAP-001 LAP-015 LAP-005,Lenovo Gaming Laptop 12
+clarifycart_full,Q023,full,high ram laptop under 47k,False,LAP-006 LAP-012 LAP-000,Lenovo Ultrabook 18
+clarifycart_full,Q024,vague,"laptop for gaming, not too expensive",False,LAP-000 LAP-015 LAP-001 LAP-008,Lenovo Gaming Laptop 12
+clarifycart_full,Q025,vague,"laptop for coding, not too expensive",False,LAP-003 LAP-000 LAP-012 LAP-006 LAP-001,Lenovo Gaming Laptop 96
+clarifycart_full,Q026,needs_budget,gaming laptop,True,LAP-000 LAP-008 LAP-001 LAP-015,Lenovo Gaming Laptop 12
+clarifycart_full,Q027,needs_category,I need a gift for my friend,True,LAP-015 LAP-011 LAP-006,Dell Notebook 42
+clarifycart_full,Q028,full,waterproof backpack under ₹4500,False,BAC-009 BAC-013 BAC-011 BAC-007 BAC-014,Wildcraft Travel Backpack 23
+clarifycart_full,Q029,full,laptop compartment backpack under ₹2500,False,BAC-013 BAC-005 BAC-014,Wildcraft Daypack 46
+clarifycart_full,Q030,vague,"backpack for trekking, not too expensive",False,BAC-009 BAC-013 BAC-014 BAC-004 BAC-002,Wildcraft Travel Backpack 23
+clarifycart_full,Q031,vague,"backpack for college, not too expensive",False,BAC-013 BAC-005 BAC-014 BAC-004 BAC-009,Wildcraft Daypack 46
+clarifycart_full,Q032,needs_budget,waterproof backpack,True,BAC-009 BAC-013 BAC-014,Wildcraft Travel Backpack 23
+clarifycart_full,Q033,brand,Wildcraft backpack under ₹1500,False,BAC-004 BAC-009 BAC-005 BAC-002 BAC-003,Wildcraft Backpack 28
+clarifycart_full,Q034,needs_category,I need a gift for my friend,True,BAC-004 BAC-009 BAC-001 BAC-002 BAC-003,Wildcraft Backpack 28
+clarifycart_full,Q035,full,fitness smartwatch below 7500,False,SMA-009 SMA-004 SMA-014 SMA-001 SMA-012,Noise Fitness Watch 34
+clarifycart_full,Q036,full,long battery smartwatch under ₹5500,False,SMA-007 SMA-000 SMA-012 SMA-001,Noise Smartwatch 60
+clarifycart_full,Q037,vague,"smartwatch for gym, not too expensive",False,SMA-009 SMA-004 SMA-014 SMA-012 SMA-001,Noise Fitness Watch 34
+clarifycart_full,Q038,vague,"smartwatch for office, not too expensive",False,SMA-007 SMA-000 SMA-005 SMA-012 SMA-001,Noise Smartwatch 60
+clarifycart_full,Q039,needs_budget,fitness smartwatch,True,SMA-004 SMA-014 SMA-001,Noise Fitness Watch 60
+clarifycart_full,Q040,brand,Garmin smartwatch under 12k,False,SMA-010 SMA-000 SMA-015 SMA-007 SMA-009,Garmin Sport Watch 20
+clarifycart_full,Q041,needs_category,I need a gift for my friend,True,SMA-006 SMA-014 SMA-001,Noise Fitness Watch 60

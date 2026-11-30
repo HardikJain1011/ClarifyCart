@@ -1,0 +1,1151 @@
+[
+ {
+  "id": "SHO-000",
+  "name": "Puma Trail Shoes 93",
+  "category": "shoes",
+  "brand": "Puma",
+  "price": 13300,
+  "rating": 3.6,
+  "tags": [
+   "breathable",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-001",
+  "name": "Skechers Running Shoes 65",
+  "category": "shoes",
+  "brand": "Skechers",
+  "price": 2460,
+  "rating": 4.0,
+  "tags": [
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-002",
+  "name": "Skechers Casual Sneakers 25",
+  "category": "shoes",
+  "brand": "Skechers",
+  "price": 3990,
+  "rating": 4.7,
+  "tags": [
+   "cushioned",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-003",
+  "name": "Nike Running Shoes 81",
+  "category": "shoes",
+  "brand": "Nike",
+  "price": 14200,
+  "rating": 4.6,
+  "tags": [
+   "breathable",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-004",
+  "name": "Skechers Trail Shoes 81",
+  "category": "shoes",
+  "brand": "Skechers",
+  "price": 1970,
+  "rating": 4.6,
+  "tags": [
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-005",
+  "name": "Skechers Running Shoes 57",
+  "category": "shoes",
+  "brand": "Skechers",
+  "price": 5590,
+  "rating": 3.6,
+  "tags": [
+   "breathable",
+   "cushioned",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-006",
+  "name": "Skechers Casual Sneakers 78",
+  "category": "shoes",
+  "brand": "Skechers",
+  "price": 2410,
+  "rating": 4.1,
+  "tags": [
+   "breathable",
+   "cushioned"
+  ]
+ },
+ {
+  "id": "SHO-007",
+  "name": "Asics Running Shoes 33",
+  "category": "shoes",
+  "brand": "Asics",
+  "price": 3450,
+  "rating": 4.4,
+  "tags": [
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-008",
+  "name": "Skechers Trail Shoes 53",
+  "category": "shoes",
+  "brand": "Skechers",
+  "price": 2990,
+  "rating": 4.4,
+  "tags": [
+   "breathable",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-009",
+  "name": "Skechers Trail Shoes 29",
+  "category": "shoes",
+  "brand": "Skechers",
+  "price": 3930,
+  "rating": 4.7,
+  "tags": [
+   "cushioned",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-010",
+  "name": "Nike Casual Sneakers 50",
+  "category": "shoes",
+  "brand": "Nike",
+  "price": 8720,
+  "rating": 3.9,
+  "tags": [
+   "breathable",
+   "cushioned"
+  ]
+ },
+ {
+  "id": "SHO-011",
+  "name": "Asics Running Shoes 44",
+  "category": "shoes",
+  "brand": "Asics",
+  "price": 1760,
+  "rating": 4.1,
+  "tags": [
+   "breathable",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-012",
+  "name": "Skechers Trail Shoes 46",
+  "category": "shoes",
+  "brand": "Skechers",
+  "price": 14760,
+  "rating": 4.4,
+  "tags": [
+   "cushioned",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-013",
+  "name": "Puma Running Shoes 73",
+  "category": "shoes",
+  "brand": "Puma",
+  "price": 2210,
+  "rating": 3.6,
+  "tags": [
+   "cushioned",
+   "lightweight"
+  ]
+ },
+ {
+  "id": "SHO-014",
+  "name": "Adidas Trail Shoes 20",
+  "category": "shoes",
+  "brand": "Adidas",
+  "price": 3750,
+  "rating": 3.7,
+  "tags": [
+   "cushioned",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SHO-015",
+  "name": "Asics Trail Shoes 63",
+  "category": "shoes",
+  "brand": "Asics",
+  "price": 10970,
+  "rating": 4.8,
+  "tags": [
+   "breathable",
+   "cushioned",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "JAC-000",
+  "name": "Columbia Rain Jacket 94",
+  "category": "jacket",
+  "brand": "Columbia",
+  "price": 1930,
+  "rating": 3.8,
+  "tags": [
+   "lightweight",
+   "packable"
+  ]
+ },
+ {
+  "id": "JAC-001",
+  "name": "Wildcraft Puffer Jacket 78",
+  "category": "jacket",
+  "brand": "Wildcraft",
+  "price": 1210,
+  "rating": 4.0,
+  "tags": [
+   "insulated",
+   "packable",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "JAC-002",
+  "name": "North Face Windcheater 81",
+  "category": "jacket",
+  "brand": "North Face",
+  "price": 13710,
+  "rating": 4.0,
+  "tags": [
+   "packable",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "JAC-003",
+  "name": "North Face Rain Jacket 34",
+  "category": "jacket",
+  "brand": "North Face",
+  "price": 6690,
+  "rating": 3.6,
+  "tags": [
+   "packable"
+  ]
+ },
+ {
+  "id": "JAC-004",
+  "name": "Decathlon Windcheater 16",
+  "category": "jacket",
+  "brand": "Decathlon",
+  "price": 1620,
+  "rating": 3.6,
+  "tags": [
+   "insulated",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "JAC-005",
+  "name": "Wildcraft Rain Jacket 36",
+  "category": "jacket",
+  "brand": "Wildcraft",
+  "price": 6320,
+  "rating": 4.3,
+  "tags": [
+   "insulated"
+  ]
+ },
+ {
+  "id": "JAC-006",
+  "name": "Wildcraft Puffer Jacket 25",
+  "category": "jacket",
+  "brand": "Wildcraft",
+  "price": 6130,
+  "rating": 3.6,
+  "tags": [
+   "lightweight",
+   "packable"
+  ]
+ },
+ {
+  "id": "JAC-007",
+  "name": "North Face Rain Jacket 23",
+  "category": "jacket",
+  "brand": "North Face",
+  "price": 2790,
+  "rating": 4.5,
+  "tags": [
+   "insulated",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "JAC-008",
+  "name": "Columbia Windcheater 56",
+  "category": "jacket",
+  "brand": "Columbia",
+  "price": 2090,
+  "rating": 3.7,
+  "tags": [
+   "insulated",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "JAC-009",
+  "name": "Columbia Puffer Jacket 76",
+  "category": "jacket",
+  "brand": "Columbia",
+  "price": 7910,
+  "rating": 4.0,
+  "tags": [
+   "insulated"
+  ]
+ },
+ {
+  "id": "JAC-010",
+  "name": "Decathlon Windcheater 52",
+  "category": "jacket",
+  "brand": "Decathlon",
+  "price": 5080,
+  "rating": 4.3,
+  "tags": [
+   "lightweight",
+   "packable",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "JAC-011",
+  "name": "Decathlon Puffer Jacket 55",
+  "category": "jacket",
+  "brand": "Decathlon",
+  "price": 2060,
+  "rating": 4.5,
+  "tags": [
+   "insulated"
+  ]
+ },
+ {
+  "id": "JAC-012",
+  "name": "North Face Windcheater 87",
+  "category": "jacket",
+  "brand": "North Face",
+  "price": 2420,
+  "rating": 4.7,
+  "tags": [
+   "insulated",
+   "lightweight"
+  ]
+ },
+ {
+  "id": "JAC-013",
+  "name": "Columbia Rain Jacket 70",
+  "category": "jacket",
+  "brand": "Columbia",
+  "price": 2180,
+  "rating": 3.8,
+  "tags": [
+   "packable"
+  ]
+ },
+ {
+  "id": "JAC-014",
+  "name": "Columbia Windcheater 54",
+  "category": "jacket",
+  "brand": "Columbia",
+  "price": 4400,
+  "rating": 4.5,
+  "tags": [
+   "waterproof"
+  ]
+ },
+ {
+  "id": "JAC-015",
+  "name": "North Face Rain Jacket 71",
+  "category": "jacket",
+  "brand": "North Face",
+  "price": 9980,
+  "rating": 4.7,
+  "tags": [
+   "insulated",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "HEA-000",
+  "name": "Bose Over-Ear Headset 20",
+  "category": "headphones",
+  "brand": "Bose",
+  "price": 4290,
+  "rating": 4.4,
+  "tags": [
+   "noise-cancelling"
+  ]
+ },
+ {
+  "id": "HEA-001",
+  "name": "Sony Earbuds 93",
+  "category": "headphones",
+  "brand": "Sony",
+  "price": 1380,
+  "rating": 3.7,
+  "tags": [
+   "bass",
+   "sweatproof",
+   "wireless"
+  ]
+ },
+ {
+  "id": "HEA-002",
+  "name": "Sennheiser Wireless Headphones 11",
+  "category": "headphones",
+  "brand": "Sennheiser",
+  "price": 5840,
+  "rating": 4.5,
+  "tags": [
+   "noise-cancelling",
+   "sweatproof",
+   "wireless"
+  ]
+ },
+ {
+  "id": "HEA-003",
+  "name": "boAt Wireless Headphones 13",
+  "category": "headphones",
+  "brand": "boAt",
+  "price": 15980,
+  "rating": 3.8,
+  "tags": [
+   "long-battery",
+   "noise-cancelling"
+  ]
+ },
+ {
+  "id": "HEA-004",
+  "name": "Sennheiser Over-Ear Headset 63",
+  "category": "headphones",
+  "brand": "Sennheiser",
+  "price": 2610,
+  "rating": 4.6,
+  "tags": [
+   "bass"
+  ]
+ },
+ {
+  "id": "HEA-005",
+  "name": "Bose Over-Ear Headset 63",
+  "category": "headphones",
+  "brand": "Bose",
+  "price": 8830,
+  "rating": 4.6,
+  "tags": [
+   "bass",
+   "long-battery",
+   "noise-cancelling"
+  ]
+ },
+ {
+  "id": "HEA-006",
+  "name": "Sennheiser Earbuds 33",
+  "category": "headphones",
+  "brand": "Sennheiser",
+  "price": 860,
+  "rating": 4.3,
+  "tags": [
+   "noise-cancelling"
+  ]
+ },
+ {
+  "id": "HEA-007",
+  "name": "boAt Over-Ear Headset 25",
+  "category": "headphones",
+  "brand": "boAt",
+  "price": 4450,
+  "rating": 4.2,
+  "tags": [
+   "long-battery",
+   "sweatproof"
+  ]
+ },
+ {
+  "id": "HEA-008",
+  "name": "Sony Wireless Headphones 41",
+  "category": "headphones",
+  "brand": "Sony",
+  "price": 19650,
+  "rating": 3.7,
+  "tags": [
+   "wireless"
+  ]
+ },
+ {
+  "id": "HEA-009",
+  "name": "Sennheiser Wireless Headphones 18",
+  "category": "headphones",
+  "brand": "Sennheiser",
+  "price": 4120,
+  "rating": 4.1,
+  "tags": [
+   "bass",
+   "long-battery",
+   "noise-cancelling"
+  ]
+ },
+ {
+  "id": "HEA-010",
+  "name": "JBL Over-Ear Headset 71",
+  "category": "headphones",
+  "brand": "JBL",
+  "price": 4120,
+  "rating": 4.2,
+  "tags": [
+   "long-battery"
+  ]
+ },
+ {
+  "id": "HEA-011",
+  "name": "JBL Wireless Headphones 67",
+  "category": "headphones",
+  "brand": "JBL",
+  "price": 22680,
+  "rating": 3.7,
+  "tags": [
+   "sweatproof"
+  ]
+ },
+ {
+  "id": "HEA-012",
+  "name": "Bose Over-Ear Headset 40",
+  "category": "headphones",
+  "brand": "Bose",
+  "price": 2510,
+  "rating": 4.1,
+  "tags": [
+   "bass"
+  ]
+ },
+ {
+  "id": "HEA-013",
+  "name": "Sony Wireless Headphones 92",
+  "category": "headphones",
+  "brand": "Sony",
+  "price": 20660,
+  "rating": 4.4,
+  "tags": [
+   "bass"
+  ]
+ },
+ {
+  "id": "HEA-014",
+  "name": "boAt Wireless Headphones 22",
+  "category": "headphones",
+  "brand": "boAt",
+  "price": 26670,
+  "rating": 4.0,
+  "tags": [
+   "long-battery",
+   "noise-cancelling"
+  ]
+ },
+ {
+  "id": "HEA-015",
+  "name": "boAt Over-Ear Headset 61",
+  "category": "headphones",
+  "brand": "boAt",
+  "price": 10350,
+  "rating": 3.9,
+  "tags": [
+   "bass"
+  ]
+ },
+ {
+  "id": "LAP-000",
+  "name": "Lenovo Gaming Laptop 12",
+  "category": "laptop",
+  "brand": "Lenovo",
+  "price": 35390,
+  "rating": 3.9,
+  "tags": [
+   "gaming",
+   "high-ram"
+  ]
+ },
+ {
+  "id": "LAP-001",
+  "name": "Asus Notebook 47",
+  "category": "laptop",
+  "brand": "Asus",
+  "price": 54330,
+  "rating": 4.2,
+  "tags": [
+   "gaming"
+  ]
+ },
+ {
+  "id": "LAP-002",
+  "name": "HP Ultrabook 20",
+  "category": "laptop",
+  "brand": "HP",
+  "price": 171100,
+  "rating": 3.8,
+  "tags": [
+   "lightweight"
+  ]
+ },
+ {
+  "id": "LAP-003",
+  "name": "Lenovo Gaming Laptop 96",
+  "category": "laptop",
+  "brand": "Lenovo",
+  "price": 116210,
+  "rating": 4.6,
+  "tags": [
+   "high-ram",
+   "lightweight"
+  ]
+ },
+ {
+  "id": "LAP-004",
+  "name": "Apple Notebook 73",
+  "category": "laptop",
+  "brand": "Apple",
+  "price": 155730,
+  "rating": 4.4,
+  "tags": [
+   "long-battery"
+  ]
+ },
+ {
+  "id": "LAP-005",
+  "name": "Dell Ultrabook 64",
+  "category": "laptop",
+  "brand": "Dell",
+  "price": 125700,
+  "rating": 4.7,
+  "tags": [
+   "gaming",
+   "ultrabook"
+  ]
+ },
+ {
+  "id": "LAP-006",
+  "name": "Lenovo Ultrabook 18",
+  "category": "laptop",
+  "brand": "Lenovo",
+  "price": 34860,
+  "rating": 3.8,
+  "tags": [
+   "high-ram"
+  ]
+ },
+ {
+  "id": "LAP-007",
+  "name": "Dell Notebook 63",
+  "category": "laptop",
+  "brand": "Dell",
+  "price": 55080,
+  "rating": 4.7,
+  "tags": [
+   "lightweight",
+   "ultrabook"
+  ]
+ },
+ {
+  "id": "LAP-008",
+  "name": "Dell Ultrabook 24",
+  "category": "laptop",
+  "brand": "Dell",
+  "price": 77120,
+  "rating": 4.8,
+  "tags": [
+   "gaming",
+   "lightweight"
+  ]
+ },
+ {
+  "id": "LAP-009",
+  "name": "HP Notebook 49",
+  "category": "laptop",
+  "brand": "HP",
+  "price": 159420,
+  "rating": 4.2,
+  "tags": [
+   "long-battery"
+  ]
+ },
+ {
+  "id": "LAP-010",
+  "name": "Asus Ultrabook 44",
+  "category": "laptop",
+  "brand": "Asus",
+  "price": 73500,
+  "rating": 4.0,
+  "tags": [
+   "long-battery"
+  ]
+ },
+ {
+  "id": "LAP-011",
+  "name": "Dell Notebook 74",
+  "category": "laptop",
+  "brand": "Dell",
+  "price": 30840,
+  "rating": 4.2,
+  "tags": [
+   "ultrabook"
+  ]
+ },
+ {
+  "id": "LAP-012",
+  "name": "Asus Gaming Laptop 23",
+  "category": "laptop",
+  "brand": "Asus",
+  "price": 46590,
+  "rating": 4.4,
+  "tags": [
+   "high-ram",
+   "long-battery",
+   "ultrabook"
+  ]
+ },
+ {
+  "id": "LAP-013",
+  "name": "Asus Gaming Laptop 98",
+  "category": "laptop",
+  "brand": "Asus",
+  "price": 170680,
+  "rating": 3.8,
+  "tags": [
+   "long-battery"
+  ]
+ },
+ {
+  "id": "LAP-014",
+  "name": "HP Notebook 91",
+  "category": "laptop",
+  "brand": "HP",
+  "price": 133280,
+  "rating": 3.7,
+  "tags": [
+   "gaming",
+   "lightweight"
+  ]
+ },
+ {
+  "id": "LAP-015",
+  "name": "Dell Notebook 42",
+  "category": "laptop",
+  "brand": "Dell",
+  "price": 34050,
+  "rating": 4.1,
+  "tags": [
+   "gaming"
+  ]
+ },
+ {
+  "id": "BAC-000",
+  "name": "American Tourister Daypack 46",
+  "category": "backpack",
+  "brand": "American Tourister",
+  "price": 5720,
+  "rating": 4.3,
+  "tags": [
+   "laptop-compartment",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "BAC-001",
+  "name": "Skybags Travel Backpack 10",
+  "category": "backpack",
+  "brand": "Skybags",
+  "price": 900,
+  "rating": 3.8,
+  "tags": [
+   "anti-theft",
+   "lightweight"
+  ]
+ },
+ {
+  "id": "BAC-002",
+  "name": "Skybags Travel Backpack 37",
+  "category": "backpack",
+  "brand": "Skybags",
+  "price": 660,
+  "rating": 4.0,
+  "tags": [
+   "lightweight"
+  ]
+ },
+ {
+  "id": "BAC-003",
+  "name": "American Tourister Travel Backpack 74",
+  "category": "backpack",
+  "brand": "American Tourister",
+  "price": 750,
+  "rating": 4.4,
+  "tags": [
+   "anti-theft"
+  ]
+ },
+ {
+  "id": "BAC-004",
+  "name": "Wildcraft Backpack 28",
+  "category": "backpack",
+  "brand": "Wildcraft",
+  "price": 760,
+  "rating": 4.0,
+  "tags": [
+   "travel"
+  ]
+ },
+ {
+  "id": "BAC-005",
+  "name": "Wildcraft Daypack 39",
+  "category": "backpack",
+  "brand": "Wildcraft",
+  "price": 1300,
+  "rating": 3.6,
+  "tags": [
+   "anti-theft",
+   "laptop-compartment",
+   "travel"
+  ]
+ },
+ {
+  "id": "BAC-006",
+  "name": "American Tourister Daypack 89",
+  "category": "backpack",
+  "brand": "American Tourister",
+  "price": 880,
+  "rating": 4.3,
+  "tags": [
+   "anti-theft"
+  ]
+ },
+ {
+  "id": "BAC-007",
+  "name": "American Tourister Daypack 27",
+  "category": "backpack",
+  "brand": "American Tourister",
+  "price": 4020,
+  "rating": 4.7,
+  "tags": [
+   "anti-theft",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "BAC-008",
+  "name": "Samsonite Daypack 97",
+  "category": "backpack",
+  "brand": "Samsonite",
+  "price": 4740,
+  "rating": 4.7,
+  "tags": [
+   "laptop-compartment",
+   "travel",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "BAC-009",
+  "name": "Wildcraft Travel Backpack 23",
+  "category": "backpack",
+  "brand": "Wildcraft",
+  "price": 850,
+  "rating": 4.0,
+  "tags": [
+   "anti-theft",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "BAC-010",
+  "name": "Wildcraft Daypack 41",
+  "category": "backpack",
+  "brand": "Wildcraft",
+  "price": 3040,
+  "rating": 4.1,
+  "tags": [
+   "travel"
+  ]
+ },
+ {
+  "id": "BAC-011",
+  "name": "Wildcraft Daypack 78",
+  "category": "backpack",
+  "brand": "Wildcraft",
+  "price": 4170,
+  "rating": 3.6,
+  "tags": [
+   "laptop-compartment",
+   "travel",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "BAC-012",
+  "name": "Wildcraft Backpack 36",
+  "category": "backpack",
+  "brand": "Wildcraft",
+  "price": 5370,
+  "rating": 3.8,
+  "tags": [
+   "anti-theft",
+   "laptop-compartment",
+   "travel"
+  ]
+ },
+ {
+  "id": "BAC-013",
+  "name": "Wildcraft Daypack 46",
+  "category": "backpack",
+  "brand": "Wildcraft",
+  "price": 2070,
+  "rating": 4.5,
+  "tags": [
+   "laptop-compartment",
+   "lightweight",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "BAC-014",
+  "name": "Skybags Daypack 98",
+  "category": "backpack",
+  "brand": "Skybags",
+  "price": 1420,
+  "rating": 3.9,
+  "tags": [
+   "anti-theft",
+   "laptop-compartment",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "BAC-015",
+  "name": "Wildcraft Daypack 22",
+  "category": "backpack",
+  "brand": "Wildcraft",
+  "price": 2110,
+  "rating": 4.4,
+  "tags": [
+   "anti-theft",
+   "lightweight",
+   "travel"
+  ]
+ },
+ {
+  "id": "SMA-000",
+  "name": "Garmin Fitness Watch 69",
+  "category": "smartwatch",
+  "brand": "Garmin",
+  "price": 4300,
+  "rating": 4.5,
+  "tags": [
+   "gps",
+   "long-battery",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SMA-001",
+  "name": "Fire-Boltt Fitness Watch 19",
+  "category": "smartwatch",
+  "brand": "Fire-Boltt",
+  "price": 1600,
+  "rating": 4.6,
+  "tags": [
+   "fitness",
+   "long-battery"
+  ]
+ },
+ {
+  "id": "SMA-002",
+  "name": "Samsung Smartwatch 19",
+  "category": "smartwatch",
+  "brand": "Samsung",
+  "price": 44100,
+  "rating": 4.3,
+  "tags": [
+   "amoled"
+  ]
+ },
+ {
+  "id": "SMA-003",
+  "name": "Noise Smartwatch 87",
+  "category": "smartwatch",
+  "brand": "Noise",
+  "price": 50400,
+  "rating": 4.6,
+  "tags": [
+   "amoled",
+   "long-battery",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SMA-004",
+  "name": "Noise Fitness Watch 60",
+  "category": "smartwatch",
+  "brand": "Noise",
+  "price": 3520,
+  "rating": 3.5,
+  "tags": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "SMA-005",
+  "name": "Fire-Boltt Sport Watch 28",
+  "category": "smartwatch",
+  "brand": "Fire-Boltt",
+  "price": 6690,
+  "rating": 4.0,
+  "tags": [
+   "long-battery",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SMA-006",
+  "name": "Noise Fitness Watch 60",
+  "category": "smartwatch",
+  "brand": "Noise",
+  "price": 1510,
+  "rating": 3.7,
+  "tags": [
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SMA-007",
+  "name": "Noise Smartwatch 60",
+  "category": "smartwatch",
+  "brand": "Noise",
+  "price": 3820,
+  "rating": 4.0,
+  "tags": [
+   "gps",
+   "long-battery",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SMA-008",
+  "name": "Noise Fitness Watch 23",
+  "category": "smartwatch",
+  "brand": "Noise",
+  "price": 35050,
+  "rating": 3.6,
+  "tags": [
+   "gps",
+   "long-battery",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SMA-009",
+  "name": "Noise Fitness Watch 34",
+  "category": "smartwatch",
+  "brand": "Noise",
+  "price": 7500,
+  "rating": 4.5,
+  "tags": [
+   "fitness",
+   "waterproof"
+  ]
+ },
+ {
+  "id": "SMA-010",
+  "name": "Garmin Sport Watch 20",
+  "category": "smartwatch",
+  "brand": "Garmin",
+  "price": 11380,
+  "rating": 3.6,
+  "tags": [
+   "amoled",
+   "fitness",
+   "long-battery"
+  ]
+ },
+ {
+  "id": "SMA-011",
+  "name": "Samsung Fitness Watch 72",
+  "category": "smartwatch",
+  "brand": "Samsung",
+  "price": 16170,
+  "rating": 3.6,
+  "tags": [
+   "amoled",
+   "fitness",
+   "gps"
+  ]
+ },
+ {
+  "id": "SMA-012",
+  "name": "Fire-Boltt Fitness Watch 42",
+  "category": "smartwatch",
+  "brand": "Fire-Boltt",
+  "price": 5330,
+  "rating": 4.5,
+  "tags": [
+   "amoled",
+   "fitness",
+   "long-battery"
+  ]
+ },
+ {
+  "id": "SMA-013",
+  "name": "Samsung Sport Watch 95",
+  "category": "smartwatch",
+  "brand": "Samsung",
+  "price": 4550,
+  "rating": 4.0,
+  "tags": [
+   "gps"
+  ]
+ },
+ {
+  "id": "SMA-014",
+  "name": "Apple Fitness Watch 80",
+  "category": "smartwatch",
+  "brand": "Apple",
+  "price": 3230,
+  "rating": 3.8,
+  "tags": [
+   "amoled",
+   "fitness"
+  ]
+ },
+ {
+  "id": "SMA-015",
+  "name": "Samsung Smartwatch 21",
+  "category": "smartwatch",
+  "brand": "Samsung",
+  "price": 11320,
+  "rating": 3.7,
+  "tags": [
+   "amoled",
+   "long-battery",
+   "waterproof"
+  ]
+ }
+]

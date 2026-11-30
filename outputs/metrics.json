@@ -1,0 +1,41 @@
+{
+  "baseline_bm25": {
+    "queries": 41,
+    "nP@5": 0.476,
+    "Hit@1": 0.463,
+    "clarification_rate": 0.0,
+    "by_type_Hit@1": {
+      "full": 0.667,
+      "vague": 0.083,
+      "needs_budget": 0.833,
+      "brand": 1.0,
+      "needs_category": 0.0
+    }
+  },
+  "clarifycart_no_clarify": {
+    "queries": 41,
+    "nP@5": 0.826,
+    "Hit@1": 0.829,
+    "clarification_rate": 0.0,
+    "by_type_Hit@1": {
+      "full": 1.0,
+      "vague": 1.0,
+      "needs_budget": 0.833,
+      "brand": 1.0,
+      "needs_category": 0.0
+    }
+  },
+  "clarifycart_full": {
+    "queries": 41,
+    "nP@5": 1.0,
+    "Hit@1": 1.0,
+    "clarification_rate": 0.293,
+    "by_type_Hit@1": {
+      "full": 1.0,
+      "vague": 1.0,
+      "needs_budget": 1.0,
+      "brand": 1.0,
+      "needs_category": 1.0
+    }
+  }
+}
